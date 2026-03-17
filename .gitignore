@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+.env
+.ipynb_checkpoints/
+data/interim/
+data/processed/
+data/outputs/
+models/checkpoints/
+.idea/
+.vscode/

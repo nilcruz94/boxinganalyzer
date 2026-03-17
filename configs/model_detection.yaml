@@ -1,0 +1,4 @@
+model_name: yolo
+weights_path: models/detection
+confidence_threshold: 0.5
+iou_threshold: 0.5

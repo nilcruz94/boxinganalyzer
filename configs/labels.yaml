@@ -1,0 +1,7 @@
+actions:
+  - jab
+  - cross
+  - hook
+  - slip
+  - duck
+  - no_action
