@@ -12,3 +12,4 @@ uvicorn
 python-dotenv
 pyyaml
 tqdm
+pytest
