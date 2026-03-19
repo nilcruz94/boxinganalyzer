@@ -1,15 +1,40 @@
+# Python
 __pycache__/
 *.pyc
 *.pyo
 *.pyd
+
+# Virtualenvs
 .venv/
+.venv311/
 venv/
 env/
+
+# Env / segredos
 .env
+.env.*
+
+# Jupyter
 .ipynb_checkpoints/
-data/interim/
-data/processed/
-data/outputs/
-models/checkpoints/
+
+# IDE
 .idea/
 .vscode/
+
+# Frontend
+boxe-front/node_modules/
+boxe-front/dist/
+boxe-front/build/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Modelos pesados
+models/checkpoints/
+
+data/interim/
+yolov8n.pt

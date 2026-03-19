@@ -1,0 +1,12 @@
+video,fighter_id,event_type,start_frame,end_frame,peak_frame,start_time_s,end_time_s,duration_frames,duration_s,score_max,score_mean,source_confidence,confidence_human,review_status,source_model,notes
+luta_001.mp4,1,jab,26,26,26,1.083,1.083,1,0.042,0.5974,0.5974,baixa,pendente,pendente,jab,pico de punho left | wrist_speed=65.28 px | elbow=26.67° | wrist_to_head=195.72 px
+luta_001.mp4,2,duck,31,31,31,1.292,1.292,1,0.042,0.6888,0.6888,media,pendente,pendente,duck,queda vertical de cabeça/corpo | head_vert=42.08 px | knee=124.40° | torso_vert=74.37 px
+luta_001.mp4,1,duck,33,34,34,1.375,1.417,2,0.083,0.6733,0.6209,media,pendente,pendente,duck,queda vertical de cabeça/corpo | head_vert=34.28 px | knee=172.90° | torso_vert=85.89 px
+luta_001.mp4,1,jab,39,39,39,1.625,1.625,1,0.042,0.5423,0.5423,baixa,pendente,pendente,jab,pico de punho left | wrist_speed=63.26 px | elbow=129.60° | wrist_to_head=224.51 px
+luta_001.mp4,1,duck,50,50,50,2.083,2.083,1,0.042,0.5636,0.5636,baixa,pendente,pendente,duck,queda vertical de cabeça/corpo | head_vert=15.94 px | knee=68.61° | torso_vert=59.54 px
+luta_001.mp4,1,duck,53,57,57,2.208,2.375,5,0.208,0.7605,0.6015,media,pendente,pendente,duck,queda vertical de cabeça/corpo | head_vert=42.30 px | knee=117.34° | torso_vert=75.57 px
+luta_001.mp4,1,jab,87,87,87,3.625,3.625,1,0.042,0.6759,0.6759,media,pendente,pendente,jab,pico de punho left | wrist_speed=147.20 px | elbow=151.39° | wrist_to_head=211.91 px
+luta_001.mp4,2,duck,178,178,178,7.417,7.417,1,0.042,0.4363,0.4363,baixa,pendente,pendente,duck,queda vertical de cabeça/corpo | head_vert=27.47 px | knee=60.18° | torso_vert=21.25 px
+luta_001.mp4,2,duck,182,182,182,7.583,7.583,1,0.042,0.613,0.613,baixa,pendente,pendente,duck,queda vertical de cabeça/corpo | head_vert=29.23 px | knee=111.31° | torso_vert=42.99 px
+luta_001.mp4,1,duck,183,183,183,7.625,7.625,1,0.042,0.8453,0.8453,alta,pendente,pendente,duck,queda vertical de cabeça/corpo | head_vert=42.36 px | knee=85.28° | torso_vert=64.55 px
+luta_001.mp4,2,jab,184,184,184,7.667,7.667,1,0.042,0.6015,0.6015,baixa,pendente,pendente,jab,pico de punho left | wrist_speed=105.04 px | elbow=32.47° | wrist_to_head=153.78 px

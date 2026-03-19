@@ -1,0 +1,141 @@
+fighter_id,event_type,start_frame,end_frame,peak_frame,start_time_s,end_time_s,duration_frames,duration_s,score_max,score_mean,confidence,notes
+1,duck,7,7,7,0.292,0.292,1,0.042,0.5031,0.5031,baixa,queda vertical de cabeça/corpo | head_vert=12.70 px | knee=152.80° | torso_vert=21.33 px
+1,duck,32,33,33,1.333,1.375,2,0.083,0.5549,0.4976,baixa,queda vertical de cabeça/corpo | head_vert=16.68 px | knee=123.30° | torso_vert=24.11 px
+1,duck,36,36,36,1.5,1.5,1,0.042,0.53,0.53,baixa,queda vertical de cabeça/corpo | head_vert=14.15 px | knee=148.60° | torso_vert=20.06 px
+1,duck,42,42,42,1.75,1.75,1,0.042,0.5773,0.5773,baixa,queda vertical de cabeça/corpo | head_vert=16.82 px | knee=142.09° | torso_vert=24.01 px
+1,duck,46,46,46,1.917,1.917,1,0.042,0.447,0.447,baixa,queda vertical de cabeça/corpo | head_vert=12.57 px | knee=86.15° | torso_vert=9.59 px
+1,jab,51,51,51,2.125,2.125,1,0.042,0.5714,0.5714,baixa,pico de punho right | wrist_speed=26.39 px | elbow=154.27° | wrist_to_head=143.87 px
+1,jab,62,62,62,2.583,2.583,1,0.042,0.5884,0.5884,baixa,pico de punho right | wrist_speed=28.59 px | elbow=150.21° | wrist_to_head=114.86 px
+2,duck,403,403,403,16.792,16.792,1,0.042,0.6277,0.6277,baixa,queda vertical de cabeça/corpo | head_vert=19.39 px | knee=145.29° | torso_vert=16.00 px
+1,jab,404,408,404,16.833,17.0,5,0.208,0.8573,0.7041,alta,pico de punho left | wrist_speed=35.98 px | elbow=166.19° | wrist_to_head=81.49 px
+1,jab,411,411,411,17.125,17.125,1,0.042,0.5923,0.5923,baixa,pico de punho left | wrist_speed=25.38 px | elbow=173.49° | wrist_to_head=89.23 px
+1,duck,412,413,413,17.167,17.208,2,0.083,0.4815,0.453,baixa,queda vertical de cabeça/corpo | head_vert=14.21 px | knee=133.57° | torso_vert=29.17 px
+2,duck,413,413,413,17.208,17.208,1,0.042,0.5452,0.5452,baixa,queda vertical de cabeça/corpo | head_vert=17.04 px | knee=137.32° | torso_vert=33.22 px
+1,jab,424,424,424,17.667,17.667,1,0.042,0.5486,0.5486,baixa,pico de punho right | wrist_speed=26.34 px | elbow=167.18° | wrist_to_head=149.81 px
+2,jab,424,424,424,17.667,17.667,1,0.042,0.5786,0.5786,baixa,pico de punho left | wrist_speed=25.86 px | elbow=143.47° | wrist_to_head=103.24 px
+1,duck,427,427,427,17.792,17.792,1,0.042,0.6083,0.6083,baixa,queda vertical de cabeça/corpo | head_vert=12.39 px | knee=59.50° | torso_vert=22.86 px
+1,slip,432,433,432,18.0,18.042,2,0.083,0.6518,0.6483,media,deslocamento lateral de cabeça | head_lat=13.20 px | head_vert=1.53 px | wrist_speed=13.04 px
+1,duck,445,445,445,18.542,18.542,1,0.042,0.5069,0.5069,baixa,queda vertical de cabeça/corpo | head_vert=14.01 px | knee=107.59° | torso_vert=10.97 px
+1,slip,449,449,449,18.708,18.708,1,0.042,0.6149,0.6149,baixa,deslocamento lateral de cabeça | head_lat=15.71 px | head_vert=0.37 px | wrist_speed=17.37 px
+1,duck,452,454,453,18.833,18.917,3,0.125,0.7462,0.6813,media,queda vertical de cabeça/corpo | head_vert=23.58 px | knee=109.85° | torso_vert=33.02 px
+2,duck,452,460,459,18.833,19.167,9,0.375,0.7431,0.4795,media,queda vertical de cabeça/corpo | head_vert=25.91 px | knee=141.90° | torso_vert=18.36 px
+2,duck,464,470,465,19.333,19.583,7,0.292,0.7172,0.5656,media,queda vertical de cabeça/corpo | head_vert=25.58 px | knee=123.54° | torso_vert=24.79 px
+1,duck,466,466,466,19.417,19.417,1,0.042,0.7043,0.7043,media,queda vertical de cabeça/corpo | head_vert=18.92 px | knee=49.54° | torso_vert=47.39 px
+1,slip,533,533,533,22.208,22.208,1,0.042,0.5535,0.5535,baixa,deslocamento lateral de cabeça | head_lat=13.08 px | head_vert=0.25 px | wrist_speed=9.86 px
+2,slip,552,552,552,23.0,23.0,1,0.042,0.6479,0.6479,media,deslocamento lateral de cabeça | head_lat=17.22 px | head_vert=4.10 px | wrist_speed=10.26 px
+2,duck,555,555,555,23.125,23.125,1,0.042,0.4626,0.4626,baixa,queda vertical de cabeça/corpo | head_vert=12.60 px | knee=150.97° | torso_vert=25.69 px
+2,duck,561,561,561,23.375,23.375,1,0.042,0.5818,0.5818,baixa,queda vertical de cabeça/corpo | head_vert=12.42 px | knee=76.73° | torso_vert=16.65 px
+2,duck,569,571,570,23.708,23.792,3,0.125,0.5672,0.5117,baixa,queda vertical de cabeça/corpo | head_vert=18.38 px | knee=101.14° | torso_vert=12.76 px
+1,duck,575,578,577,23.958,24.083,4,0.167,0.7725,0.5276,media,queda vertical de cabeça/corpo | head_vert=26.26 px | knee=122.11° | torso_vert=16.19 px
+1,slip,729,729,729,30.375,30.375,1,0.042,0.7226,0.7226,media,deslocamento lateral de cabeça | head_lat=10.92 px | head_vert=0.55 px | wrist_speed=7.94 px
+2,slip,768,768,768,32.0,32.0,1,0.042,0.4067,0.4067,baixa,deslocamento lateral de cabeça | head_lat=10.72 px | head_vert=3.54 px | wrist_speed=9.22 px
+1,jab,783,783,783,32.625,32.625,1,0.042,0.72,0.72,media,pico de punho left | wrist_speed=37.85 px | elbow=165.92° | wrist_to_head=142.44 px
+1,jab,786,787,787,32.75,32.792,2,0.083,0.7939,0.7374,media,pico de punho left | wrist_speed=33.41 px | elbow=153.82° | wrist_to_head=134.92 px
+1,jab,790,791,791,32.917,32.958,2,0.083,0.7,0.642,media,pico de punho left | wrist_speed=40.54 px | elbow=63.09° | wrist_to_head=34.15 px
+1,duck,794,794,794,33.083,33.083,1,0.042,0.4982,0.4982,baixa,queda vertical de cabeça/corpo | head_vert=19.90 px | knee=144.84° | torso_vert=11.24 px
+1,jab,794,794,794,33.083,33.083,1,0.042,0.5856,0.5856,baixa,pico de punho left | wrist_speed=27.35 px | elbow=154.33° | wrist_to_head=116.51 px
+2,duck,799,800,800,33.292,33.333,2,0.083,0.656,0.5899,media,queda vertical de cabeça/corpo | head_vert=29.67 px | knee=59.81° | torso_vert=8.33 px
+1,jab,803,803,803,33.458,33.458,1,0.042,0.6248,0.6248,baixa,pico de punho right | wrist_speed=32.42 px | elbow=67.68° | wrist_to_head=99.00 px
+2,duck,803,816,811,33.458,34.0,14,0.583,0.7811,0.5931,media,queda vertical de cabeça/corpo | head_vert=27.22 px | knee=89.94° | torso_vert=21.50 px
+1,duck,808,810,810,33.667,33.75,3,0.125,0.7664,0.7381,media,queda vertical de cabeça/corpo | head_vert=22.59 px | knee=57.38° | torso_vert=32.64 px
+1,duck,815,815,815,33.958,33.958,1,0.042,0.5537,0.5537,baixa,queda vertical de cabeça/corpo | head_vert=18.23 px | knee=81.24° | torso_vert=11.31 px
+1,duck,820,824,820,34.167,34.333,5,0.208,0.6257,0.5884,baixa,queda vertical de cabeça/corpo | head_vert=15.86 px | knee=124.56° | torso_vert=22.88 px
+2,duck,820,820,820,34.167,34.167,1,0.042,0.644,0.644,media,queda vertical de cabeça/corpo | head_vert=21.58 px | knee=170.26° | torso_vert=21.90 px
+2,duck,831,831,831,34.625,34.625,1,0.042,0.6164,0.6164,baixa,queda vertical de cabeça/corpo | head_vert=17.53 px | knee=163.57° | torso_vert=16.95 px
+1,duck,860,860,860,35.833,35.833,1,0.042,0.6202,0.6202,baixa,queda vertical de cabeça/corpo | head_vert=19.35 px | knee=118.84° | torso_vert=38.70 px
+2,duck,860,860,860,35.833,35.833,1,0.042,0.7638,0.7638,media,queda vertical de cabeça/corpo | head_vert=27.82 px | knee=99.03° | torso_vert=29.04 px
+2,duck,867,867,867,36.125,36.125,1,0.042,0.4599,0.4599,baixa,queda vertical de cabeça/corpo | head_vert=13.60 px | knee=143.37° | torso_vert=32.16 px
+2,slip,873,873,873,36.375,36.375,1,0.042,0.5553,0.5553,baixa,deslocamento lateral de cabeça | head_lat=12.64 px | head_vert=2.34 px | wrist_speed=15.35 px
+1,duck,881,884,884,36.708,36.833,4,0.167,0.7247,0.5392,media,queda vertical de cabeça/corpo | head_vert=29.02 px | knee=86.24° | torso_vert=11.40 px
+2,duck,888,888,888,37.0,37.0,1,0.042,0.513,0.513,baixa,queda vertical de cabeça/corpo | head_vert=20.61 px | knee=122.07° | torso_vert=7.03 px
+1,duck,894,896,895,37.25,37.333,3,0.125,0.7636,0.6503,media,queda vertical de cabeça/corpo | head_vert=29.05 px | knee=95.36° | torso_vert=17.70 px
+2,duck,894,894,894,37.25,37.25,1,0.042,0.8161,0.8161,media,queda vertical de cabeça/corpo | head_vert=30.48 px | knee=105.89° | torso_vert=19.04 px
+1,jab,895,895,895,37.292,37.292,1,0.042,0.4538,0.4538,baixa,pico de punho left | wrist_speed=26.01 px | elbow=29.31° | wrist_to_head=59.45 px
+1,slip,899,899,899,37.458,37.458,1,0.042,0.4452,0.4452,baixa,deslocamento lateral de cabeça | head_lat=10.61 px | head_vert=3.48 px | wrist_speed=15.22 px
+1,duck,904,905,904,37.667,37.708,2,0.083,0.6263,0.6263,baixa,queda vertical de cabeça/corpo | head_vert=17.44 px | knee=143.16° | torso_vert=13.18 px
+2,slip,952,953,952,39.667,39.708,2,0.083,0.6286,0.5993,baixa,deslocamento lateral de cabeça | head_lat=13.64 px | head_vert=1.24 px | wrist_speed=3.50 px
+1,jab,981,983,983,40.875,40.958,3,0.125,0.83,0.7803,alta,pico de punho right | wrist_speed=38.19 px | elbow=172.56° | wrist_to_head=146.70 px
+1,jab,988,991,988,41.167,41.292,4,0.167,0.8124,0.7483,media,pico de punho right | wrist_speed=28.94 px | elbow=165.98° | wrist_to_head=91.63 px
+2,slip,991,991,991,41.292,41.292,1,0.042,0.4448,0.4448,baixa,deslocamento lateral de cabeça | head_lat=11.90 px | head_vert=3.28 px | wrist_speed=9.83 px
+2,jab,992,993,993,41.333,41.375,2,0.083,0.5831,0.5751,baixa,pico de punho right | wrist_speed=33.60 px | elbow=37.05° | wrist_to_head=67.72 px
+2,slip,994,994,994,41.417,41.417,1,0.042,0.7528,0.7528,media,deslocamento lateral de cabeça | head_lat=23.24 px | head_vert=2.51 px | wrist_speed=7.66 px
+1,jab,1040,1040,1040,43.333,43.333,1,0.042,0.5158,0.5158,baixa,pico de punho right | wrist_speed=23.97 px | elbow=64.66° | wrist_to_head=34.95 px
+1,jab,1062,1062,1062,44.25,44.25,1,0.042,0.72,0.72,media,pico de punho right | wrist_speed=37.96 px | elbow=166.01° | wrist_to_head=122.38 px
+1,jab,1067,1067,1067,44.458,44.458,1,0.042,0.5325,0.5325,baixa,pico de punho right | wrist_speed=26.20 px | elbow=144.13° | wrist_to_head=145.92 px
+1,slip,1071,1071,1071,44.625,44.625,1,0.042,0.5976,0.5976,baixa,deslocamento lateral de cabeça | head_lat=14.02 px | head_vert=2.70 px | wrist_speed=4.36 px
+1,jab,1072,1072,1072,44.667,44.667,1,0.042,0.6595,0.6595,media,pico de punho right | wrist_speed=24.73 px | elbow=176.12° | wrist_to_head=125.83 px
+1,jab,1075,1075,1075,44.792,44.792,1,0.042,0.6996,0.6996,media,pico de punho left | wrist_speed=26.88 px | elbow=156.36° | wrist_to_head=114.28 px
+2,jab,1078,1078,1078,44.917,44.917,1,0.042,0.72,0.72,media,pico de punho left | wrist_speed=40.65 px | elbow=171.46° | wrist_to_head=128.92 px
+2,jab,1081,1084,1084,45.042,45.167,4,0.167,0.7437,0.5868,media,pico de punho left | wrist_speed=38.52 px | elbow=154.72° | wrist_to_head=119.13 px
+1,jab,1084,1084,1084,45.167,45.167,1,0.042,0.6406,0.6406,media,pico de punho left | wrist_speed=35.06 px | elbow=141.16° | wrist_to_head=111.30 px
+1,duck,1085,1085,1085,45.208,45.208,1,0.042,0.6151,0.6151,baixa,queda vertical de cabeça/corpo | head_vert=15.22 px | knee=124.48° | torso_vert=19.44 px
+2,slip,1086,1086,1086,45.25,45.25,1,0.042,0.4125,0.4125,baixa,deslocamento lateral de cabeça | head_lat=12.28 px | head_vert=2.28 px | wrist_speed=8.66 px
+1,slip,1087,1087,1087,45.292,45.292,1,0.042,0.6277,0.6277,baixa,deslocamento lateral de cabeça | head_lat=22.35 px | head_vert=4.24 px | wrist_speed=5.45 px
+1,jab,1089,1089,1089,45.375,45.375,1,0.042,0.5821,0.5821,baixa,pico de punho right | wrist_speed=30.91 px | elbow=30.87° | wrist_to_head=78.31 px
+1,slip,1090,1092,1090,45.417,45.5,3,0.125,0.6423,0.5934,media,deslocamento lateral de cabeça | head_lat=15.15 px | head_vert=2.64 px | wrist_speed=7.92 px
+2,duck,1176,1180,1178,49.0,49.167,5,0.208,0.5175,0.4222,baixa,queda vertical de cabeça/corpo | head_vert=16.26 px | knee=140.24° | torso_vert=9.97 px
+2,duck,1212,1212,1212,50.5,50.5,1,0.042,0.4871,0.4871,baixa,queda vertical de cabeça/corpo | head_vert=20.01 px | knee=139.27° | torso_vert=10.11 px
+1,jab,1397,1399,1398,58.208,58.292,3,0.125,0.8481,0.7442,alta,pico de punho right | wrist_speed=43.03 px | elbow=177.59° | wrist_to_head=69.30 px
+2,duck,1401,1401,1401,58.375,58.375,1,0.042,0.4542,0.4542,baixa,queda vertical de cabeça/corpo | head_vert=19.86 px | knee=150.18° | torso_vert=9.87 px
+1,slip,1406,1408,1408,58.583,58.667,3,0.125,0.4481,0.4381,baixa,deslocamento lateral de cabeça | head_lat=14.10 px | head_vert=4.70 px | wrist_speed=9.59 px
+2,duck,1408,1409,1409,58.667,58.708,2,0.083,0.5832,0.4923,baixa,queda vertical de cabeça/corpo | head_vert=19.32 px | knee=142.82° | torso_vert=19.72 px
+1,slip,1431,1431,1431,59.625,59.625,1,0.042,0.5561,0.5561,baixa,deslocamento lateral de cabeça | head_lat=16.84 px | head_vert=3.27 px | wrist_speed=17.96 px
+1,slip,1478,1478,1478,61.583,61.583,1,0.042,0.5577,0.5577,baixa,deslocamento lateral de cabeça | head_lat=12.53 px | head_vert=1.05 px | wrist_speed=9.17 px
+1,duck,1491,1491,1491,62.125,62.125,1,0.042,0.4863,0.4863,baixa,queda vertical de cabeça/corpo | head_vert=14.67 px | knee=145.44° | torso_vert=18.32 px
+1,slip,1516,1516,1516,63.167,63.167,1,0.042,0.4656,0.4656,baixa,deslocamento lateral de cabeça | head_lat=11.57 px | head_vert=3.16 px | wrist_speed=8.57 px
+1,duck,1517,1517,1517,63.208,63.208,1,0.042,0.7448,0.7448,media,queda vertical de cabeça/corpo | head_vert=21.29 px | knee=69.72° | torso_vert=32.10 px
+2,slip,1540,1540,1540,64.167,64.167,1,0.042,0.8259,0.8259,alta,deslocamento lateral de cabeça | head_lat=21.93 px | head_vert=0.24 px | wrist_speed=15.70 px
+2,duck,1548,1552,1552,64.5,64.667,5,0.208,0.7137,0.5455,media,queda vertical de cabeça/corpo | head_vert=22.93 px | knee=105.60° | torso_vert=19.46 px
+2,duck,1556,1556,1556,64.833,64.833,1,0.042,0.4669,0.4669,baixa,queda vertical de cabeça/corpo | head_vert=17.26 px | knee=84.52° | torso_vert=9.09 px
+1,duck,1568,1570,1568,65.333,65.417,3,0.125,0.73,0.6804,media,queda vertical de cabeça/corpo | head_vert=20.39 px | knee=45.85° | torso_vert=42.40 px
+2,slip,1569,1569,1569,65.375,65.375,1,0.042,0.6715,0.6715,media,deslocamento lateral de cabeça | head_lat=17.68 px | head_vert=3.59 px | wrist_speed=5.88 px
+2,slip,1572,1572,1572,65.5,65.5,1,0.042,0.926,0.926,alta,deslocamento lateral de cabeça | head_lat=23.80 px | head_vert=3.34 px | wrist_speed=3.75 px
+1,duck,1574,1574,1574,65.583,65.583,1,0.042,0.4254,0.4254,baixa,queda vertical de cabeça/corpo | head_vert=16.66 px | knee=95.37° | torso_vert=7.92 px
+1,slip,1582,1582,1582,65.917,65.917,1,0.042,0.6388,0.6388,media,deslocamento lateral de cabeça | head_lat=12.31 px | head_vert=2.76 px | wrist_speed=9.26 px
+1,duck,1588,1588,1588,66.167,66.167,1,0.042,0.5834,0.5834,baixa,queda vertical de cabeça/corpo | head_vert=19.24 px | knee=136.58° | torso_vert=20.26 px
+2,duck,1590,1590,1590,66.25,66.25,1,0.042,0.4358,0.4358,baixa,queda vertical de cabeça/corpo | head_vert=13.41 px | knee=110.92° | torso_vert=8.79 px
+1,duck,1597,1598,1598,66.542,66.583,2,0.083,0.627,0.5745,baixa,queda vertical de cabeça/corpo | head_vert=17.91 px | knee=119.90° | torso_vert=26.80 px
+2,duck,1598,1598,1598,66.583,66.583,1,0.042,0.4254,0.4254,baixa,queda vertical de cabeça/corpo | head_vert=18.98 px | knee=118.50° | torso_vert=6.88 px
+1,duck,1601,1602,1601,66.708,66.75,2,0.083,0.4962,0.4294,baixa,queda vertical de cabeça/corpo | head_vert=19.12 px | knee=120.34° | torso_vert=8.82 px
+2,duck,1601,1601,1601,66.708,66.708,1,0.042,0.7774,0.7774,media,queda vertical de cabeça/corpo | head_vert=24.47 px | knee=85.57° | torso_vert=39.35 px
+2,slip,1607,1607,1607,66.958,66.958,1,0.042,0.6816,0.6816,media,deslocamento lateral de cabeça | head_lat=22.82 px | head_vert=2.82 px | wrist_speed=16.78 px
+2,duck,1611,1611,1611,67.125,67.125,1,0.042,0.5772,0.5772,baixa,queda vertical de cabeça/corpo | head_vert=17.01 px | knee=128.72° | torso_vert=18.44 px
+2,slip,1616,1616,1616,67.333,67.333,1,0.042,0.6111,0.6111,baixa,deslocamento lateral de cabeça | head_lat=11.48 px | head_vert=2.78 px | wrist_speed=9.42 px
+1,duck,1672,1673,1673,69.667,69.708,2,0.083,0.8712,0.7618,alta,queda vertical de cabeça/corpo | head_vert=24.71 px | knee=59.21° | torso_vert=34.34 px
+2,duck,1676,1676,1676,69.833,69.833,1,0.042,0.7017,0.7017,media,queda vertical de cabeça/corpo | head_vert=24.26 px | knee=160.15° | torso_vert=14.18 px
+1,duck,1678,1680,1680,69.917,70.0,3,0.125,0.8261,0.6993,alta,queda vertical de cabeça/corpo | head_vert=28.01 px | knee=97.18° | torso_vert=19.45 px
+2,jab,1787,1787,1787,74.458,74.458,1,0.042,0.7189,0.7189,media,pico de punho right | wrist_speed=28.54 px | elbow=166.19° | wrist_to_head=33.87 px
+1,duck,1806,1807,1806,75.25,75.292,2,0.083,0.6611,0.66,media,queda vertical de cabeça/corpo | head_vert=23.31 px | knee=106.09° | torso_vert=13.90 px
+1,duck,1818,1820,1820,75.75,75.833,3,0.125,0.688,0.5356,media,queda vertical de cabeça/corpo | head_vert=21.00 px | knee=92.20° | torso_vert=15.56 px
+1,jab,1821,1821,1821,75.875,75.875,1,0.042,0.5719,0.5719,baixa,pico de punho left | wrist_speed=42.13 px | elbow=15.63° | wrist_to_head=72.26 px
+1,duck,1827,1828,1828,76.125,76.167,2,0.083,0.5778,0.4788,baixa,queda vertical de cabeça/corpo | head_vert=18.36 px | knee=99.89° | torso_vert=13.48 px
+1,jab,1875,1875,1875,78.125,78.125,1,0.042,0.6713,0.6713,media,pico de punho left | wrist_speed=39.09 px | elbow=145.02° | wrist_to_head=71.64 px
+2,duck,1879,1879,1879,78.292,78.292,1,0.042,0.491,0.491,baixa,queda vertical de cabeça/corpo | head_vert=22.12 px | knee=157.91° | torso_vert=8.46 px
+1,duck,1882,1882,1882,78.417,78.417,1,0.042,0.4475,0.4475,baixa,queda vertical de cabeça/corpo | head_vert=17.49 px | knee=156.64° | torso_vert=9.23 px
+1,duck,1889,1893,1891,78.708,78.875,5,0.208,0.6584,0.5664,media,queda vertical de cabeça/corpo | head_vert=30.62 px | knee=148.60° | torso_vert=17.10 px
+2,duck,1892,1892,1892,78.833,78.833,1,0.042,0.7057,0.7057,media,queda vertical de cabeça/corpo | head_vert=18.09 px | knee=91.33° | torso_vert=16.67 px
+1,duck,1901,1901,1901,79.208,79.208,1,0.042,0.5703,0.5703,baixa,queda vertical de cabeça/corpo | head_vert=20.02 px | knee=149.74° | torso_vert=29.18 px
+2,duck,1901,1901,1901,79.208,79.208,1,0.042,0.5615,0.5615,baixa,queda vertical de cabeça/corpo | head_vert=18.72 px | knee=154.52° | torso_vert=32.44 px
+2,slip,1985,1985,1985,82.708,82.708,1,0.042,0.6714,0.6714,media,deslocamento lateral de cabeça | head_lat=11.55 px | head_vert=0.44 px | wrist_speed=8.58 px
+1,duck,1989,1990,1989,82.875,82.917,2,0.083,0.4123,0.4018,baixa,queda vertical de cabeça/corpo | head_vert=12.46 px | knee=148.80° | torso_vert=14.69 px
+2,duck,1991,1992,1991,82.958,83.0,2,0.083,0.649,0.6332,media,queda vertical de cabeça/corpo | head_vert=20.04 px | knee=134.84° | torso_vert=28.85 px
+2,duck,1997,1997,1997,83.208,83.208,1,0.042,0.6766,0.6766,media,queda vertical de cabeça/corpo | head_vert=22.24 px | knee=143.12° | torso_vert=17.04 px
+2,duck,2017,2017,2017,84.042,84.042,1,0.042,0.96,0.96,alta,queda vertical de cabeça/corpo | head_vert=29.42 px | knee=50.60° | torso_vert=22.47 px
+1,duck,2019,2019,2019,84.125,84.125,1,0.042,0.5785,0.5785,baixa,queda vertical de cabeça/corpo | head_vert=13.17 px | knee=122.44° | torso_vert=18.36 px
+1,duck,2022,2023,2022,84.25,84.292,2,0.083,0.6056,0.5211,baixa,queda vertical de cabeça/corpo | head_vert=16.98 px | knee=106.68° | torso_vert=13.16 px
+2,duck,2022,2025,2024,84.25,84.375,4,0.167,0.7576,0.6652,media,queda vertical de cabeça/corpo | head_vert=28.32 px | knee=102.30° | torso_vert=29.51 px
+2,duck,2069,2069,2069,86.208,86.208,1,0.042,0.8637,0.8637,alta,queda vertical de cabeça/corpo | head_vert=20.29 px | knee=73.53° | torso_vert=14.15 px
+2,duck,2076,2076,2076,86.5,86.5,1,0.042,0.6145,0.6145,baixa,queda vertical de cabeça/corpo | head_vert=15.61 px | knee=124.31° | torso_vert=22.01 px
+1,duck,2077,2078,2077,86.542,86.583,2,0.083,0.673,0.6344,media,queda vertical de cabeça/corpo | head_vert=16.75 px | knee=99.26° | torso_vert=21.99 px
+2,duck,2082,2082,2082,86.75,86.75,1,0.042,0.8808,0.8808,alta,queda vertical de cabeça/corpo | head_vert=22.95 px | knee=67.39° | torso_vert=25.82 px
+1,duck,2083,2084,2084,86.792,86.833,2,0.083,0.4791,0.4484,baixa,queda vertical de cabeça/corpo | head_vert=13.21 px | knee=159.48° | torso_vert=20.08 px
+2,duck,2086,2089,2086,86.917,87.042,4,0.167,0.7338,0.5836,media,queda vertical de cabeça/corpo | head_vert=17.49 px | knee=101.28° | torso_vert=20.63 px
+2,duck,2101,2110,2105,87.542,87.917,10,0.417,0.8064,0.5786,media,queda vertical de cabeça/corpo | head_vert=31.75 px | knee=76.61° | torso_vert=23.06 px
+2,duck,2121,2122,2122,88.375,88.417,2,0.083,0.6965,0.6235,media,queda vertical de cabeça/corpo | head_vert=22.31 px | knee=138.59° | torso_vert=18.19 px
+2,jab,2123,2125,2125,88.458,88.542,3,0.125,0.794,0.5603,media,pico de punho left | wrist_speed=47.87 px | elbow=128.41° | wrist_to_head=61.70 px
+1,jab,2124,2124,2124,88.5,88.5,1,0.042,0.6673,0.6673,media,pico de punho left | wrist_speed=32.30 px | elbow=37.97° | wrist_to_head=25.33 px
+1,duck,2125,2125,2125,88.542,88.542,1,0.042,0.5979,0.5979,baixa,queda vertical de cabeça/corpo | head_vert=14.46 px | knee=77.44° | torso_vert=26.41 px
+2,duck,2127,2129,2127,88.625,88.708,3,0.125,0.6051,0.5513,baixa,queda vertical de cabeça/corpo | head_vert=14.09 px | knee=62.10° | torso_vert=21.59 px
+1,duck,2128,2129,2128,88.667,88.708,2,0.083,0.4558,0.4211,baixa,queda vertical de cabeça/corpo | head_vert=14.01 px | knee=144.51° | torso_vert=18.91 px
+1,jab,2129,2129,2129,88.708,88.708,1,0.042,0.4348,0.4348,baixa,pico de punho left | wrist_speed=29.59 px | elbow=71.28° | wrist_to_head=78.55 px
+1,jab,2189,2189,2189,91.208,91.208,1,0.042,0.4479,0.4479,baixa,pico de punho left | wrist_speed=30.08 px | elbow=112.48° | wrist_to_head=121.66 px
